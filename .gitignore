@@ -1,0 +1,17 @@
+# macOS
+.DS_Store
+
+# Xcode / iOS
+*.xcodeproj/
+!*.xcodeproj/project.pbxproj
+xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Windows / Go build artifacts
+*.exe
+*.dll
+windows-daemon/iphonecam
